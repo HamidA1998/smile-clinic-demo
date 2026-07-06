@@ -1,0 +1,40 @@
+{
+  "project": "your-smile-clinic-growth-engine",
+  "purpose": "Sellable creative automation layer for a premium dental clinic website redesign",
+  "provider": "Kie.ai",
+  "docs": {
+    "submitTask": "https://api.kie.ai/api/v1/jobs/createTask",
+    "getTaskDetails": "https://api.kie.ai/api/v1/jobs/recordInfo",
+    "nanoBanana": "https://docs.kie.ai/market/google/nano-banana",
+    "nanoBananaEdit": "https://docs.kie.ai/market/google/nano-banana-edit",
+    "commonTaskDetails": "https://docs.kie.ai/market/common/get-task-detail"
+  },
+  "notes": [
+    "Use Nano Banana variants for fast campaign stills and concept art.",
+    "Use edit flows for seasonal offer variants, whitening campaigns, and hero swaps.",
+    "Use callbacks in production so generated assets can flow into the CMS or approval queue."
+  ],
+  "models": [
+    {
+      "slug": "nano-banana-campaign-stills",
+      "label": "Campaign still generation",
+      "model": "google/nano-banana",
+      "output": "Hero images, ad stills, social variants",
+      "promptDirection": "Premium Manchester cosmetic dentistry, warm editorial lighting, natural confident smiles, luxury clinical setting"
+    },
+    {
+      "slug": "nano-banana-offer-edits",
+      "label": "Offer image refinement",
+      "model": "google/nano-banana-edit",
+      "output": "Seasonal edits, text-safe crops, treatment-specific landing imagery",
+      "promptDirection": "Preserve facial realism, cleaner composition, brighter clinical palette, premium dental brand finish"
+    }
+  ],
+  "workflow": [
+    "Generate still options for Invisalign, whitening, veneers, and implants campaigns.",
+    "Select approved art direction with staff or client.",
+    "Run image edits for offer variants and responsive crops.",
+    "Push approved assets into the website and Remotion scene templates.",
+    "Track completion through callbacks and task status polling."
+  ]
+}

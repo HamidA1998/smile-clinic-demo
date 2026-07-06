@@ -1,0 +1,39 @@
+{
+  "project": "your-smile-clinic-remotion-reels",
+  "format": "vertical-short-form",
+  "goal": "Turn website treatment content into reusable patient-acquisition video reels",
+  "reels": [
+    {
+      "slug": "yoursmile-invisalign",
+      "durationSeconds": 20,
+      "hook": "Want straighter teeth without the obvious braces look?",
+      "scenes": [
+        "Brand and Manchester location opener",
+        "Patient concern headline",
+        "Invisalign benefits and suitability",
+        "Consultation CTA with phone and WhatsApp"
+      ]
+    },
+    {
+      "slug": "yoursmile-whitening",
+      "durationSeconds": 15,
+      "hook": "A brighter smile can be a very fast confidence upgrade.",
+      "scenes": [
+        "Fast visual opener",
+        "Shade and maintenance explanation",
+        "Complimentary consultation CTA"
+      ]
+    },
+    {
+      "slug": "yoursmile-makeover",
+      "durationSeconds": 25,
+      "hook": "Not sure if you need bonding, veneers, whitening, or all three?",
+      "scenes": [
+        "AI Smile Concierge intro",
+        "Treatment matching logic",
+        "Before-and-after proof placeholder",
+        "Premium consultation CTA"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+▲ Next.js 16.2.2 (webpack)
+- Local:         http://127.0.0.1:3100
+- Network:       http://127.0.0.1:3100
+✓ Ready in 164ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3001
+- PID:          64262
+- Dir:          /Users/hamidamjad/Documents/Playground/smile-clinic-demo
+- Log:          .next/dev/logs/next-development.log
+
+Run kill 64262 to stop it.
+[?25h
